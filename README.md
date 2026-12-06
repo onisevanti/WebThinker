@@ -304,3 +304,24 @@ For any questions or feedback, please reach out to us at [xiaoxi_li@ruc.edu.cn](
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=RUC-NLPIR/WebThinker&type=Date)](https://www.star-history.com/#RUC-NLPIR/WebThinker&Date)
+
+
+## Kubernetes
+
+Deploy WebThinker to Kubernetes using Helm:
+
+```bash
+# Add chart
+helm repo add WebThinker https://charts.example.com
+helm repo update
+
+# Install
+helm install my-WebThinker WebThinker/WebThinker \
+  --namespace default \
+  --set image.tag=v1.2.0
+```
+
+### Values
+See [values.yaml](helm/WebThinker/values.yaml) for all configuration options.
+### Ingress
+Comes with optional Ingress + TLS via cert-manager.
